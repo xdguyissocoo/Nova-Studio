@@ -1,0 +1,3 @@
+# Nova Studio dependencies
+tkinter        # GUI toolkit (usually included with Python)
+Pillow         # Image processing library
